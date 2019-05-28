@@ -57,8 +57,8 @@ A pull request merge changes from one forked project into another – in this ca
 1. Log in as detfaellesdesignsystem.
 1. Click on the button “New pull request”.<br/>[[images/processes/new-pull-request-btn.png]]
 1. Set base repository as detfaellesdesignsystem/dkfds-components
-1. Set head repository as DKFDSdevelop/dkfds-components
-1. Click Create pull request
+1. Set head repository as DKFDSdevelop/dkfds-components<br />[[images/processes/compare-changes-pullrequest.png]]
+1. Click Create pull request<br />[[images/processes/create-pull-request-btn.png]]
 1. Enter a merge comment – For example, which sprint(s) is contained in this merge 
 1. Check the commits, and finish the pull request by clicking Merge pull request
 1. Click Confirm merge
