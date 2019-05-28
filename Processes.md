@@ -55,7 +55,7 @@ In order to get your changes from DKFDSdevelop into detfaellesdesignsystem you n
 A pull request merge changes from one forked project into another – in this case from our forked DKFDSdevelop into our original account - detfaellesdesignsystem. You can see it as a develop and production environment.
 1. Go to https://github.com/detfaellesdesignsystem/dkfds-components.
 1. Log in as detfaellesdesignsystem.
-1. Click on the button “New pull request”. [[images/processes/new-pull-request-btn.png]]
+1. Click on the button “New pull request”.<br/>[[images/processes/new-pull-request-btn.png]]
 1. Set base repository as detfaellesdesignsystem/dkfds-components
 1. Set head repository as DKFDSdevelop/dkfds-components
 1. Click Create pull request
