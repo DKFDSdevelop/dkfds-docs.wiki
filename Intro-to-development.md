@@ -173,7 +173,7 @@ Installation of Bundler:
 4. Wait until the installation finishes and copy/paste another command: “gem install bundler --pre”
 5. Wait for the installation to finish. It should now state that you have a version of 1.16 or above
 
-Congratulations! You have now installed Bundler  .
+Congratulations! You have now installed Bundler.
 
 Now we just need to check if Bundler is in your PATH.
 
@@ -249,9 +249,10 @@ If you came directly from the above chapter then you probably already have Visua
 4. Usually the address is: http://127.0.0.1:4000/. Copy/paste the specified address from the terminal in a browser and you will see FDS.
 
 Congratulations! FDS is up and running. 
-### Link the dkfds-docs project and the dkfds-components and dkfds-plugins projects
+
 If you haven’t already set up the dkfds-components and dkfds-plugins project go ahead and do that.
-#### Link dkfds-components to dkfds-docs locally
+
+### Link dkfds-components to dkfds-docs locally
 1. Open a cmd and navigate to the root folder of dkfds-components project
 1. Run command `npm link`. 
 	1. Npm link = this project can now be “npm installed” using this folder on your machine instead of downloading it from the internet. 
