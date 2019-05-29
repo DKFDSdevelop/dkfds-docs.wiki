@@ -13,7 +13,7 @@ Follow these steps in order to commit your changes and update GitHub Pages.
 1. Open cmd and navigate to your local DKFDSdevelop/dkfds-docs project.
 1. Run the command: `npm run build` – wait for it to finish.
 1. Run the command: `npm run publish` – wait for it to finish.
-1. Check your unstaged files with git status.
+1. Check your unstaged files with `git status`.
 1. If everything matches – `run git add --all` to stage your changes.
 1. Commit your files: `git commit -m “Your commit message”`.
 1. Run command: `git push`.
@@ -56,39 +56,39 @@ A pull request merge changes from one forked project into another – in this ca
 1. Go to https://github.com/detfaellesdesignsystem/dkfds-components.
 1. Log in as detfaellesdesignsystem.
 1. Click on the button “New pull request”.<br/>[[images/processes/new-pull-request-btn.png]]
-1. Set base repository as detfaellesdesignsystem/dkfds-components
+1. Set base repository as detfaellesdesignsystem/dkfds-components.
 1. Set head repository as DKFDSdevelop/dkfds-components<br />[[images/processes/compare-changes-pullrequest.png]]
 1. Click Create pull request<br />[[images/processes/create-pull-request-btn.png]]
-1. Enter a merge comment – For example, which sprint(s) is contained in this merge 
-1. Check the commits, and finish the pull request by clicking Merge pull request
-1. Click Confirm merge
-1. Pull the changes down locally
-     1. Open a cmd and navigate to your detfaellesdesignsystem/dkfds-components folder
-     1. Run the command `git pull`
-     1. Run the command `npm run build`
+1. Enter a merge comment – For example, which sprint(s) is contained in this merge. <br />[[images/processes/pullrequest-merge-message.png]]
+1. Check the commits, and finish the pull request by clicking Merge pull request.<br />[[images/processes/merge-pull-request.png]]
+1. Click Confirm merge.<br />[[images/processes/confirm-merge.png]]
+1. Pull the changes down locally.
+     1. Open a cmd and navigate to your detfaellesdesignsystem/dkfds-components folder.
+     1. Run the command `git pull`.
+     1. Run the command `npm run build`.
 
 Do the same for https://github.com/detfaellesdesignsystem/dkfds-plugins and https://github.com/detfaellesdesignsystem/dkfds-docs - in that order.
 
 #### Check your merge locally and publish to Github pages
-- After merging your changes into the repositories with pull request, pull the changes down to your local repositories with the command git pull.
-- Be sure that the projects are linked with npm link (See the document Intro to development for FDS, section 2.4).
-- Run cmd command npm run build on dkfds-components and dkfds-plugins.
-- When done run cmd command npm run build on dkfds-docs.
-- Run gulp html on dkfds-docs.
-- Wait for the changes to be regenerated and check your local version of the docs site and verify the changes are present.
-- Run npm run build again and then npm run publish.
-- Commit and push the changes in every project.
-- Check the changes on https://detfaellesdesignsystem.github.io/dkfds-docs/
+1. After merging your changes into the repositories with pull request, pull the changes down to your local repositories with the command `git pull`.
+1. Be sure that the projects are linked with `npm link` (See the document Intro to development for FDS, section 2.4).
+1. Run cmd command `npm run build` on dkfds-components and dkfds-plugins.
+1. When done run cmd command `npm run build` on dkfds-docs.
+1. Run `gulp html` on dkfds-docs.
+1. Wait for the changes to be regenerated and check your local version of the docs site and verify the changes are present.
+1. Run `npm run build` again and then `npm run publish`.
+1. Commit and push the changes in every project.
+1. Check the changes on https://detfaellesdesignsystem.github.io/dkfds-docs/
 ### Release to npm
 #### dkfds-components
-1. Change the versionnumber in packages.json. See https://detfaellesdesignsystem.github.io/dkfds-docs/omdesignsystemet/releases/ for semantic versioning. 
+1. Change the versionnumber in packages.json. See https://detfaellesdesignsystem.github.io/dkfds-docs/omdesignsystemet/releases/ for semantic versioning. <br />[[images/processes/version.png]]
 1. Run cmd command `npm run build` from the root folder of dkfds-components.
 1. Run cmd as administrator.
 1. Verify you are logged into npm as detfaellesdesignsystem with command `npm whoami`.
 1. Run command `npm publish`.
 1. Verify the package number on npm has updated. https://www.npmjs.com/package/dkfds.
 #### dkfds-plugins
-7. Change the versionnumber in packages.json – should be the same as dkfds.
+7. Change the versionnumber in packages.json – should be the same as dkfds.<br />[[images/processes/version-plugins.png]]
 8. Run cmd command `npm run build` from the root folder of dkfds-plugins.
 9. Run cmd as administrator.
 10. Verify you are logged into npm as detfaellesdesignsystem with command `npm whoami`.
@@ -106,12 +106,12 @@ This is how to do it:
 1. First we need to create the zip file. Open cmd and navigate to your detfaellesdesignsystem/dkfds-components folder
 2. Run the command `npm run release`
 3. A zip file is created under the dist folder of your project folder.
-4. Open https://github.com/detfaellesdesignsystem/dkfds-components/releases and click on Draft new release
+4. Open https://github.com/detfaellesdesignsystem/dkfds-components/releases and click on Draft new release<br />[[images/processes/releases.png]]
 5. Tag version contains the version number
 6. Title contains the versionnumber in the format v4.0.1.
 7. Enter the release notes for this release. The release notes should match the ones on the docs site. See the section Update releasenotes to see what to and what not to add.
-8. Attach the generated zip file corresponding to the version you are creating a release for.
-9. Click Publish release.
+8. Attach the generated zip file corresponding to the version you are creating a release for.<br />[[images/processes/release-attachment.png]]
+9. Click Publish release.<br />[[images/processes/publish-release-btn.png]]
 
 ### Update releasenotes
 When a new release has been made, the release notes on the docs site should be updated so the new version is listed.
@@ -137,7 +137,7 @@ To sync develop with the main repos you would have to pull the changes into deve
 2. Commit or stash your changes.
 3. Run the command `git fetch upstream`
     1.If it fails run the command: `git remote add upstream https://github.com/detfaellesdesignsystem/dkfds-components.git`
-4. Run the command git pull upstream master
+4. Run the command `git pull upstream master`
 5. Do the same for dkfds-components and dkfds-plugins if they have changes. The path should be changed according to project.
 
 
