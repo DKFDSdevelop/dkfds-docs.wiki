@@ -1,6 +1,6 @@
 ## Introduction
 This document introduces the project Det Fælles Designsystem – referred to as FDS – to new developers who are going to work on this project.
-### Project introduction
+### Repositories
 FDS is divided into three repositories on Github.
 - dkfds-components
 - dkfds-plugins 
@@ -21,12 +21,12 @@ The plugins repository contains styling for third party plugins like Datatables,
 The docs project is what the documentation site is made up of. It’s a working example of how to use dkfds on a site.
 
 Every change and update in plugins and components should be visible on this site.
-#### Environments
+### Environments
 On Det Fælles Designsystem we have 3 different environments. 
 - Production
 - Local
 - Develop
-##### Local environment
+#### Local environment
 The local environment is your local version of all three projects which runs only on your own machine.
 ##### Production environment
 Our setup of develop and production is a bit different than what you might normally be used to. Since we are using github as our hosting server, we have two github accounts:
@@ -34,12 +34,13 @@ Our setup of develop and production is a bit different than what you might norma
 - DKFDSdevelop
 
 Both accounts have all three repositories, however only detfaellesdesignsystem holds the original and therefore the production repositories.
-##### Develop environment
+#### Develop environment
 The Github account DKFDSdevelop contains all three repositories, but they are each a fork of the repositories on the account detfaellesdesignsystem.
 
 When developing you would need to work on these repositories, where we will then create a pull request on detfaellesdesignsystem for each project when we need to release the changes.
 
 You would then need to setup all 6 repositories locally.
+
 ## Setting up local environment
 This section describes how to set up the projects locally on your own machine.
 
@@ -68,7 +69,7 @@ This guide specifies how to set up the documentationsite locally on your machine
 These instructions are specifically created for windows 10 users, but other windows users can use this guide as well, only with minor changes to the steps. 
 
 Note that you might be asked to restart your computer at some point. However, this is only needed in certain situations.
-#### Downloading and Installing the Software tools
+
 To get started with Det Fælles Designsystem different software tools need to be installed.
 
 Here is a list of the software needed:
@@ -84,7 +85,7 @@ Don’t worry if you think the list of software needed looks long! Most of them 
 The next chapters will thoroughly guide you through all the steps needed to install the software tools listed above. Hang on!
 
 Whenever you are going through an installation setup where it is not explained what you should do at that exact window, you should simply press the “next” button and leave the settings as they are.
-##### The IDE (Visual Studio Code)
+#### Installing the IDE (Visual Studio Code)
 _If you already have Visual Studio Code or some other preferred IDE installed on your machine, then you can skip to the next chapter._
 
 The first thing you need to install is an IDE. An IDE (Integrated Development Environment) is a piece of software where you can see, edit and make code. In this guide, we will use the IDE called Visual Studio Code because of its simplicity.
@@ -97,7 +98,7 @@ Installation:
 5. When the installation finishes, un-tick the “Launch Visual Studio Code” box and press the “Finish” button.
 
 Congratulations! Now you have Visual Studio Code downloaded and ready for development.
-##### Git
+#### Installing git
 _If you already have Git installed and added to your PATH, then you can skip to the next chapter._
 
 Git is the tool that makes you able to download the latest version of dkfds. This tool can also be used if you have made changes that you want to make public to other contributors.
@@ -129,7 +130,7 @@ Go through the following steps to properly check if the command prompt can displ
 	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
 
 You may now move on!
-##### Ruby
+#### Installing Ruby
 Ruby and Bundler (See next chapter) are tools that we are only going to use to setup FDS. 
 
 Installation of Ruby:
@@ -146,6 +147,7 @@ Installation of Ruby:
 11. Go to the RubyInstaller2 command window again, and this time press the number ‘2’ followed by enter
 12. An update will begin in the command prompt where a lot text will be displayed. After some time, the update will finish. Press the number ‘3’ followed by enter to start the last installation.
 13. A lot of text will be displayed once again. When the installation is done, press enter to close the command prompt window. 
+
 Congratulations! You have now installed Ruby. 
 
 Now we just need to check if Ruby is in your PATH. What is important to note here is that Ruby is called “gem” in the command prompt. So, whenever we want to use Ruby in the command prompt we will be using “gem” instead of “ruby”.
@@ -162,7 +164,7 @@ Go through the following steps to properly check if the command prompt can displ
 
 You may now move on!
 
-##### Bundler
+#### Installing Bundler
 Installation of Bundler:
 
 1. Open the Windows Command Prompt (press the windows button and write “cmd” or “command prompt”)
@@ -186,7 +188,7 @@ Go through the following steps to properly check if the command prompt can displ
 	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
 
 You may now move on!
-##### Node Package Manager (npm)
+#### Installing Node Package Manager (npm)
 We are going to use Node Package Manager (which is part of NodeJS) to install the frontend guideline once everything is setup and the guideline has been downloaded. 
 
 Installation of npm:
