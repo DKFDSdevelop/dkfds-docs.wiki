@@ -33,8 +33,8 @@ This section lists the commands used on each of the three projects.
 2. Run the command `npm start` to start the docs site up locally
 3. Open three new cmd and navigate to dkfds-docs, dkfds-components and dkfds-plugins
 ## Changing something in dkfds-components and dkfds-plugins
-When you change something in dkfds-components or dkfds-plugins run the command npm run build.
-Afterwards run the command npm run build from the root of dkfds-docs to get the changes into the docs site to test.
+When you change something in dkfds-components or dkfds-plugins run the command `npm run build`.
+Afterwards run the command `npm run build` from the root of dkfds-docs to get the changes into the docs site to test.
 ## Generate new example images
 1.	Open cmd and navigate to dkfds-docs
 2.	Run the command `node example-dumps.js`
