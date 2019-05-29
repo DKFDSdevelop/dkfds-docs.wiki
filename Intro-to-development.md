@@ -97,3 +97,76 @@ Installation:
 5. When the installation finishes, un-tick the “Launch Visual Studio Code” box and press the “Finish” button.
 
 Congratulations! Now you have Visual Studio Code downloaded and ready for development.
+##### Git
+_If you already have Git installed and added to your PATH, then you can skip to the next chapter._
+
+Git is the tool that makes you able to download the latest version of dkfds. This tool can also be used if you have made changes that you want to make public to other contributors.
+
+Installation of Git:
+1. Go to the download page: https://git-scm.com/downloads
+2. Press the windows download button and a download will begin shortly after
+3. Press the downloaded file and go through the installation setup for Git
+5. When the window Adjusting your PATH environment is shown make sure that the box Use GIT from the Windows Command Prompt is ticked as shown on the image.<br />[[images/introduction/install-git.png]]
+6.	Leave the rest of the setup as it is, and press next until the installation will begin
+7.	Close installation without launching Git Bash
+
+Congratulations! Now you have Git installed on your computer.
+
+From now on, after each of the installations on your computer (except for SourceTree), we will check if the installed software has correctly been added to your PATH. If you don’t know what this means it is explained in the 
+
+Troubleshooting chapter in the section: Adding a program to your PATH, however, it is not required knowledge to complete the setup.
+
+To check if a software tool is in your PATH, we check if the command prompt can display the version number of each of the tools.
+
+Go through the following steps to properly check if the command prompt can display the version of Git:
+1. Open the Windows Command Prompt (press the windows button and write “cmd” or “command prompt”)
+2. A command prompt window will open. In the command prompt copy/paste: “git --version” and press enter as shown in the image below.
+3. If the console outputs: “git version [some_git_version]”, where [some_git_version] is replaced by a number (the number doesn’t need to be the exact same as shown in the image), then Git is successfully in your path and may move on to the next chapter.
+4. If the console outputs: “'git' is not recognized as an internal or external command” then try the next steps
+	1. Make sure that you wrote or copy/pasted the exact same command as stated above. Note that there is a space between ‘git’ and ‘--version’, and that there is two ‘-‘ after each other. If it works then continue with the next chapter.
+	1. Open a new Windows Command Prompt and try again (Sometimes the command prompt needs to be reopened to get the recent changes). If it works then continue with the next chapter. 
+	1. Restart your computer and try again (Sometimes the computer needs to be restarted to get the recent changes). If it works then continue with the next chapter.
+	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
+
+You may now move on!
+##### Ruby
+Ruby and Bundler (See next chapter) are tools that we are only going to use to setup FDS. 
+
+Installation of Ruby:
+1. Go to the download page: https://rubyinstaller.org/downloads/
+2. Press the link with the latest version of Ruby and the proper bit-version depending on whether you have a 64bit or 32bit machine and a download will begin shortly after
+3. Press the downloaded file and go through the installation setup for Ruby
+4. When the window Installation Destination and Optional Tasks is shown make sure that the box Add Ruby executables to your PATH is ticked as shown on the image. <br />[[images/introduction/install-ruby.png]]
+5. Press the install button and wait for the installation to finish
+6. When finished make sure that box Run ‘ridk install’ to install MSYS2 and development toolchain is ticked
+7. Press finish and wait for a new command prompt window with the title RubyInstaller2 to popup. See what the window looks like below.<br />[[images/introduction/ruby-cmd.png]]
+8. The newly popped up window will have three options. Press the number ‘1’ followed by enter.
+9. This will trigger a new installation setup (See image below), where you simply press next until the installation begins. <br />[[images/introduction/msys2-install1.png]]
+10. When the installation is done, un-tick the Run MSYS2 64bit now box, and finish the installation<br />[[images/introduction/msys2-install1.png]]<br />[[images/introduction/msys2-install2.png]]
+11. Go to the RubyInstaller2 command window again, and this time press the number ‘2’ followed by enter
+12. An update will begin in the command prompt where a lot text will be displayed. After some time, the update will finish. Press the number ‘3’ followed by enter to start the last installation.
+13. A lot of text will be displayed once again. When the installation is done, press enter to close the command prompt window. 
+Congratulations! You have now installed Ruby. 
+
+Now we just need to check if Ruby is in your PATH. What is important to note here is that Ruby is called “gem” in the command prompt. So, whenever we want to use Ruby in the command prompt we will be using “gem” instead of “ruby”.
+
+Go through the following steps to properly check if the command prompt can display the version of Ruby:
+1. Open the Windows Command Prompt (press the windows button and write “cmd” or “command prompt”)
+2. A command prompt window will open. In the command prompt copy/paste “gem -v” and press enter as shown in the image below.
+3. If the console outputs: “[some_ruby_version]”, where [some_ruby_version] is replaced by a number (the number doesn’t need to be the exact same as shown in the image), then Ruby is successfully in your path and may move on to the next chapter.
+4. If the console outputs: “'gem' is not recognized as an internal or external command” then try the next steps
+	1. Make sure that you wrote the exact same command as stated above. Note that there is a space between ‘gem’ and ‘-v’, and that there is only one ‘-‘. If it works then continue with the next chapter.
+	1. Open a new Windows Command Prompt and try again (Sometimes the command prompt needs to be reopened to get the recent changes). If it works then continue with the next chapter. 
+	1. Restart your computer and try again (Sometimes the computer needs to be restarted to get the recent changes). If it works then continue with the next chapter.
+	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
+
+
+
+
+
+
+
+
+
+
+
