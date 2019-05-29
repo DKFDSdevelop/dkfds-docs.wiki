@@ -299,3 +299,24 @@ Most of the times it is simply a matter of telling the command prompt, where you
 6. Press OK and close the windows, to finish the setup of the system variables.
 
 If your command prompt still comes up with the same message then try the above guide once more, or ask your favorite programmer.
+
+## Developing after setup
+### Start server
+After everything has been set up, the only think you need to have running is the following:
+
+Open cmd in the documents project root folder: npm start (starts local documentation site).
+### Changes in components
+When you have changed something in dkfds-components, be sure to run the command npm run build in cmd – where you have navigated to the root of the project folder.
+
+Afterwards open a cmd and navigate to dkfds-docs and run the same command, npm run build.
+
+When done, your changes should be visible in your local version of FDS. Be aware of cache, though.
+
+### Changes in plugins
+When you have changed something in dkfds-plugins, be sure to run the command npm run build in cmd – where you have navigated to the root of the project folder.
+
+Afterwards open a cmd and navigate to dkfds-docs and run the same command, npm run build.
+
+When done, your changes should be visible in your local version of FDS. Be aware of cache, though.
+
+
