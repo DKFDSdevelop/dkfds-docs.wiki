@@ -247,7 +247,31 @@ If you came directly from the above chapter then you probably already have Visua
 4. Usually the address is: http://127.0.0.1:4000/. Copy/paste the specified address from the terminal in a browser and you will see FDS.
 
 Congratulations! FDS is up and running. 
+### Link the dkfds-docs project and the dkfds-components and dkfds-plugins projects
+If you haven’t already set up the dkfds-components and dkfds-plugins project go ahead and do that.
+#### Link dkfds-components to dkfds-docs locally
+1. Open a cmd and navigate to the root folder of dkfds-components project
+1. Run command `npm link`. 
+	1. Npm link = this project can now be “npm installed” using this folder on your machine instead of downloading it from the internet. 
+1. Open a cmd and navigate to the root folder of the documentation project
+1. Run the command `npm link dkfds`
+1. Validate that it worked by looking in the node_modules folder, the dkfds folder should be a shortcut.
+### Link dkfds-plugins to dkfds-docs locally
+1. Open a cmd and navigate to the root folder of dkfds-plugins project
+1. Run command `npm link`. 
+	1. Npm link = this project can now be “npm installed” using this folder on your machine instead of downloading it from the internet. 
+1. Open a cmd and navigate to the root folder of the documentation project
+1. Run the command `npm link dkfds-plugins`
+1. Validate that it worked by looking in the node_modules folder, the dkfds-plugins folder should be a shortcut.
+## The server is running - what now?
+If everything went well in all of the above chapters and you have the server running (See chapter 2.3), then you should see FDS when entering the server address shown in the terminal in your browser (Usually http://127.0.0.1:4000). Now you are probably wondering what you can do with this? 
+3.1	The local and the public page
+First of all you should know what the difference between the page shown on:  http://127.0.0.1:4000/ which from now will be called the local page and the page shown on https://designsystem.dk which will from now on be called the public page.
 
+The public page is the version of the FDS that is accessible by everyone via the internet by entering in the address: https://designsystem.dk from anywhere. 
 
+The local page is your own version of FDS. When you clone dkfds-docs (See chapter 2.2.2) you get a complete replica of the public page including all the code that makes it. Running the server then goes through all the code and from that creates what is called a local server. This local server is what you access by entering the local address specified above, and you are the only one who can access it. 
 
+What you can now do, is make changes to the code which will then change your local version. This allows you to experiment and do interesting changes without affecting the official and public version. When a change has been made to the code (Let’s say you have changed the title of a header) then you should press save (ctrl + s), and after around two minutes, the changes will be applied to the local server.
 
+When you have made some changes to the code that is interesting for the rest of the world to see. You can commit your changes through Git.
