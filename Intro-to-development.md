@@ -160,12 +160,93 @@ Go through the following steps to properly check if the command prompt can displ
 	1. Restart your computer and try again (Sometimes the computer needs to be restarted to get the recent changes). If it works then continue with the next chapter.
 	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
 
+You may now move on!
 
+##### Bundler
+Installation of Bundler:
 
+1. Open the Windows Command Prompt (press the windows button and write “cmd” or “command prompt”)
+2. Copy/paste the following command: “gem install bundler” and press enter
+3. A window from your firewall may pop-up asking you to allow access to “Ruby interpreter (CUI)” as shown in image below. Press the “Allow access” button to continue the setup.<br />[[images/introduction/bundler-install1.png]]
+4. Wait until the installation finishes and copy/paste another command: “gem install bundler --pre”
+5. Wait for the installation to finish. It should now state that you have a version of 1.16 or above
 
+Congratulations! You have now installed Bundler  .
 
+Now we just need to check if Bundler is in your PATH.
 
+Go through the following steps to properly check if the command prompt can display the version of Bundler:
+1. Open the Windows Command Prompt (press the windows button and write “cmd” or “command prompt”)
+2. A command prompt window will open. In the command prompt copy/paste “bundler -v” and press enter as shown in the image below.
+3. If the console outputs: “Bundler version [some_bundler_version]”, where [some_bundler_version] is replaced by a number (the number doesn’t need to be the exact same as shown in the image), then Bundler is successfully in your path and may move on to the next chapter.
+4. If the console outputs: “'bundler' is not recognized as an internal or external command” then try the next steps
+	1. Make sure that you wrote the exact same command as stated above. Note that there is a space between ‘bundler’ and ‘-v’, and that there is only one ‘-‘. If it works then continue with the next chapter.
+	1. Open a new Windows Command Prompt and try again (Sometimes the command prompt needs to be reopened to get the recent changes). If it works then continue with the next chapter. 
+	1. Restart your computer and try again (Sometimes the computer needs to be restarted to get the recent changes). If it works then continue with the next chapter.
+	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
 
+You may now move on!
+##### Node Package Manager (npm)
+We are going to use Node Package Manager (which is part of NodeJS) to install the frontend guideline once everything is setup and the guideline has been downloaded. 
+
+Installation of npm:
+1. Go to the download page: https://nodejs.org/en/
+2. Press the LTS-version and a download will begin shortly after
+3. Press the downloaded file and go through the installation setup for NodeJS (Which contains npm) 
+4. When the installation is done close the setup
+
+Congratulations! You have now installed npm.
+
+Now we just need to check if npm is in your PATH.
+
+Go through the following steps to properly check if the command prompt can display the version of npm:
+1. Open a new Windows Command Prompt (press the windows button and write “cmd” or “command prompt”)
+2. A command prompt window will open. In the command prompt copy/paste “npm -v” and press enter as shown in the image below.
+3. If the console outputs: “[some_npm_version]”, where [some_npm_version] is replaced by a number (the number doesn’t need to be the exact same as shown in the image), then npm is successfully in your path and may move on to the next chapter. 
+4. If the console outputs: “npm' is not recognized as an internal or external command” then try the next steps
+	1. Make sure that you wrote the exact same command as stated above. Note that there is a space between ‘npm’ and ‘-v’, and that there is only one ‘-‘. If it works then continue with the next chapter.
+	1. Open a new Windows Command Prompt and try again (Sometimes the command prompt needs to be reopened to get the recent changes). If it works then continue with the next chapter. 
+	1. Restart your computer and try again (Sometimes the computer needs to be restarted to get the recent changes). If it works then continue with the next chapter.
+	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
+
+You may now move on!
+
+#### Download dkfds-docs
+After completing the setup with the detfaellesdesignsystem repositories, start over from here, but remember to clone the repositories from here: https://github.com/DKFDSdevelop
+
+The first step needed is to download dkfds-docs.
+
+This can be done by doing the following steps:
+1. Open your favorite Source-control program (e.g. SourceTree, GitExt etc). 
+2. Clone the following path: https://github.com/detfaellesdesignsystem/dkfds-docs.git
+	1. Choose a place on your machine where to download the styleguide, remember this path as we will use it later. 
+	1. Folder name should be: ‘dkfds-docs‘
+	1. Notice: the path to the folder should not contain, æ, ø, or å, or other special characters. Or else Jekyll wont work. 
+	1. The local folder should be set to [ROOT]
+
+Congratulations! You have now downloaded the documentationsite to your computer.
+
+#### Installation
+After downloading the next step is to install it. This can be done with the following steps:
+
+1. Open a command prompt (cmd)  and navigatie to the location of the ‘dkfds-docs’-folder you just downloaded
+2. Write “npm install” and press enter
+3. An installation will begin and it will take some time to finish. 
+4. The installation will succeed if all the downloaded software has been properly installed. It can sometimes be difficult to see how the installation went. Below is an image of what the terminal will write upon a successful installation. (Notice that the several warnings are shown. Simply ignore these) <br />[[images/introduction/install-cmd.png]]
+5. If the installation was not successful then some software has not been properly installed. Go ask your favorite developer what is wrong or try and install all the necessary software again. Below is an image of what a failing installation may look like.<br />[[images/introduction/install-cmd-error.png]]
+
+If the installation was successful then congratulations! You have now installed the dkfds-docs.
+
+### Running the FDS documentationsite locally
+Now that everything is installed including the FDS itself, it’s time to get it up and running. To do this go through the below steps:
+
+If you came directly from the above chapter then you probably already have Visual Studio Code open with a terminal ready. If so, then you can jump to step 3.   
+1. Open a command prompt (cmd)  and navigate to the location of your local dkfds-docs folder. 
+2. To run FDS copy/paste the following input into the terminal and press enter: npm start --incremental
+3. After some time, the terminal will output: “Server running… press ctrl-c to stop.” indicating that the server is running. Above the server running text, a server address is shown. This is where you can access FDS locally.
+4. Usually the address is: http://127.0.0.1:4000/. Copy/paste the specified address from the terminal in a browser and you will see FDS.
+
+Congratulations! FDS is up and running. 
 
 
 
