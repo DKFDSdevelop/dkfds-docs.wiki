@@ -142,7 +142,7 @@ Installation of Ruby:
 7. Press finish and wait for a new command prompt window with the title RubyInstaller2 to popup. See what the window looks like below.<br />[[images/introduction/ruby-cmd.png]]
 8. The newly popped up window will have three options. Press the number ‘1’ followed by enter.
 9. This will trigger a new installation setup (See image below), where you simply press next until the installation begins. <br />[[images/introduction/msys2-install1.png]]
-10. When the installation is done, un-tick the Run MSYS2 64bit now box, and finish the installation<br />[[images/introduction/msys2-install1.png]]<br />[[images/introduction/msys2-install2.png]]
+10. When the installation is done, un-tick the Run MSYS2 64bit now box, and finish the installation<br />[[images/introduction/msys2-install2.png]]
 11. Go to the RubyInstaller2 command window again, and this time press the number ‘2’ followed by enter
 12. An update will begin in the command prompt where a lot text will be displayed. After some time, the update will finish. Press the number ‘3’ followed by enter to start the last installation.
 13. A lot of text will be displayed once again. When the installation is done, press enter to close the command prompt window. 
