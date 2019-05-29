@@ -115,7 +115,7 @@ Congratulations! Now you have Git installed on your computer.
 
 From now on, after each of the installations on your computer (except for SourceTree), we will check if the installed software has correctly been added to your PATH. If you don’t know what this means it is explained in the 
 
-Troubleshooting chapter in the section: Adding a program to your PATH, however, it is not required knowledge to complete the setup.
+Troubleshooting chapter in the section: <a href="#adding-a-program-to-your-path">Adding a program to your PATH</a>, however, it is not required knowledge to complete the setup.
 
 To check if a software tool is in your PATH, we check if the command prompt can display the version number of each of the tools.
 
@@ -127,7 +127,7 @@ Go through the following steps to properly check if the command prompt can displ
 	1. Make sure that you wrote or copy/pasted the exact same command as stated above. Note that there is a space between ‘git’ and ‘--version’, and that there is two ‘-‘ after each other. If it works then continue with the next chapter.
 	1. Open a new Windows Command Prompt and try again (Sometimes the command prompt needs to be reopened to get the recent changes). If it works then continue with the next chapter. 
 	1. Restart your computer and try again (Sometimes the computer needs to be restarted to get the recent changes). If it works then continue with the next chapter.
-	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
+	1. Jump down to the Troubleshooting chapter in the section: <a href="#adding-a-program-to-your-path">Adding a program to your PATH</a>
 
 You may now move on!
 #### Installing Ruby
@@ -160,7 +160,7 @@ Go through the following steps to properly check if the command prompt can displ
 	1. Make sure that you wrote the exact same command as stated above. Note that there is a space between ‘gem’ and ‘-v’, and that there is only one ‘-‘. If it works then continue with the next chapter.
 	1. Open a new Windows Command Prompt and try again (Sometimes the command prompt needs to be reopened to get the recent changes). If it works then continue with the next chapter. 
 	1. Restart your computer and try again (Sometimes the computer needs to be restarted to get the recent changes). If it works then continue with the next chapter.
-	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
+	1. Jump down to the Troubleshooting chapter in the section: <a href="#adding-a-program-to-your-path">Adding a program to your PATH</a>
 
 You may now move on!
 
@@ -185,7 +185,7 @@ Go through the following steps to properly check if the command prompt can displ
 	1. Make sure that you wrote the exact same command as stated above. Note that there is a space between ‘bundler’ and ‘-v’, and that there is only one ‘-‘. If it works then continue with the next chapter.
 	1. Open a new Windows Command Prompt and try again (Sometimes the command prompt needs to be reopened to get the recent changes). If it works then continue with the next chapter. 
 	1. Restart your computer and try again (Sometimes the computer needs to be restarted to get the recent changes). If it works then continue with the next chapter.
-	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
+	1. Jump down to the Troubleshooting chapter in the section: <a href="#adding-a-program-to-your-path">Adding a program to your PATH</a>
 
 You may now move on!
 #### Installing Node Package Manager (npm)
@@ -209,7 +209,7 @@ Go through the following steps to properly check if the command prompt can displ
 	1. Make sure that you wrote the exact same command as stated above. Note that there is a space between ‘npm’ and ‘-v’, and that there is only one ‘-‘. If it works then continue with the next chapter.
 	1. Open a new Windows Command Prompt and try again (Sometimes the command prompt needs to be reopened to get the recent changes). If it works then continue with the next chapter. 
 	1. Restart your computer and try again (Sometimes the computer needs to be restarted to get the recent changes). If it works then continue with the next chapter.
-	1. Jump down to the Troubleshooting chapter in the section: Adding a program to your PATH
+	1. Jump down to the Troubleshooting chapter in the section: <a href="#adding-a-program-to-your-path">Adding a program to your PATH</a>
 
 You may now move on!
 
