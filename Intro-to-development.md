@@ -265,7 +265,7 @@ If you haven’t already set up the dkfds-components and dkfds-plugins project g
 1. Validate that it worked by looking in the node_modules folder, the dkfds-plugins folder should be a shortcut.
 ## The server is running - what now?
 If everything went well in all of the above chapters and you have the server running (See chapter 2.3), then you should see FDS when entering the server address shown in the terminal in your browser (Usually http://127.0.0.1:4000). Now you are probably wondering what you can do with this? 
-3.1	The local and the public page
+### The local and the public page
 First of all you should know what the difference between the page shown on:  http://127.0.0.1:4000/ which from now will be called the local page and the page shown on https://designsystem.dk which will from now on be called the public page.
 
 The public page is the version of the FDS that is accessible by everyone via the internet by entering in the address: https://designsystem.dk from anywhere. 
@@ -275,3 +275,27 @@ The local page is your own version of FDS. When you clone dkfds-docs (See chapte
 What you can now do, is make changes to the code which will then change your local version. This allows you to experiment and do interesting changes without affecting the official and public version. When a change has been made to the code (Let’s say you have changed the title of a header) then you should press save (ctrl + s), and after around two minutes, the changes will be applied to the local server.
 
 When you have made some changes to the code that is interesting for the rest of the world to see. You can commit your changes through Git.
+## Troubleshooting
+### Adding a program to your PATH
+If the command prompt displays one of the following texts:
+- “‘git’ is not recognized as an internal or external command, operable program or batch file”
+- “‘gem’ is not recognized as an internal or external command, operable program or batch file”
+- “‘bundler’ is not recognized as an internal or external command, operable program or batch file”
+- “‘npm’ is not recognized as an internal or external command, operable program or batch file”
+
+LIST OF 4: “[‘git’, ‘gem’, ‘bundler’ or ‘npm’] is not recognized as an internal or external command, operable program or batch file” it is most likely that the Path to the command prompt doesn’t know yet.
+
+Most of the times it is simply a matter of telling the command prompt, where your newly installed software is located. This is done by adding a software to the Path-variables. This guide will go through each step to properly add the Path to your system variables:
+1. Right-click on “This-PC” and then click Properties<br />[[images/introduction/troubleshoot-1.png]]
+2. Press the “Advanced System Settings” button to the left<br />[[images/introduction/troubleshoot-2.png]]
+3. Press the “Environment Variables…” button<br />[[images/introduction/troubleshoot-3.png]]
+4. Double-click on the Path-field in the System variables section<br />[[images/introduction/troubleshoot-4.png]]
+5. From this window, we can add paths to our system variables which is basically the same as telling out command prompt that we have installed a new piece of software. We now have two options. 
+	1. Press the “new” button and copy/paste in one of the following destinations depending on what software tool you are trying to add to the system variables. This will only work if the installation folder was not changed during the installation.
+		1. Git: “C:\Program Files\nodejs\”
+		1. npm: “C:\Program Files\nodejs\”
+		1. Ruby or Bundler: “C:\Ruby24-x64\bin”
+	1. Press the “browse“ button and locate the folder where the newly installed software is located. Try to look for them either in the C-drive or in the program files folder<br />[[images/introduction/troubleshoot-5.png]]<br />[[images/introduction/troubleshoot-6.png]]
+6. Press OK and close the windows, to finish the setup of the system variables.
+
+If your command prompt still comes up with the same message then try the above guide once more, or ask your favorite programmer.
